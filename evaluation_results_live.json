@@ -1,0 +1,56 @@
+{
+  "mode": "LIVE",
+  "provider": "OpenRouter",
+  "model": "NVIDIA Nemotron 3.5 Super VL",
+  "model_id": "nvidia/nemotron-3.5-super-vl",
+  "model_id_used": "nvidia/nemotron-3.5-super-vl",
+  "evaluated_at": "2026-12-06T10:07:34+0530",
+  "responses": [
+    {
+      "task_id": "conveyor_belt_incorrect_placement_42_0__q1",
+      "question": "How many industrial conveyor belt objects are visible in this scene?",
+      "response": "Based on the image, there are 5 industrial conveyor belt objects visible.",
+      "model_id": "nvidia/nemotron-3.5-super-vl",
+      "image_request_reached_api": true,
+      "status": "ok",
+      "error": null,
+      "empty_response": false,
+      "elapsed_s": 4.801
+    }
+  ],
+  "scores": {
+    "total": 1,
+    "correct": 1,
+    "incorrect": 0,
+    "accuracy": 100.0,
+    "avg_latency_s": 4.801,
+    "per_category": {
+      "object_counting": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "per_challenge": {
+      "incorrect_placement": {
+        "correct": 1,
+        "total": 1
+      }
+    },
+    "details": [
+      {
+        "task_id": "conveyor_belt_incorrect_placement_42_0__q1",
+        "scene_id": "conveyor_belt_incorrect_placement_42_0",
+        "category": "conveyor_belt",
+        "challenge": "incorrect_placement",
+        "question_category": "object_counting",
+        "question": "How many industrial conveyor belt objects are visible in this scene?",
+        "expected": "5",
+        "prediction": "Based on the image, there are 5 industrial conveyor belt objects visible.",
+        "correct": true,
+        "latency_s": 4.801
+      }
+    ],
+    "failed_requests": 0,
+    "empty_responses": 0
+  }
+}

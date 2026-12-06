@@ -1,0 +1,144 @@
+{
+  "model": "NVIDIA Nemotron 3.5 Super VL (OpenRouter)",
+  "model_id": "nvidia/nemotron-3.5-super-vl:free",
+  "responses": [
+    {
+      "task_id": "robotic_arm_missing_component_42_0__q1",
+      "question": "How many industrial robotic arm objects are visible in this scene?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 11.522
+    },
+    {
+      "task_id": "robotic_arm_missing_component_42_0__q2",
+      "question": "Which object category appears closest to the left edge of the image?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 10.005
+    },
+    {
+      "task_id": "robotic_arm_missing_component_42_0__q3",
+      "question": "Does every robotic arm in this scene have a visible end effector?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 9.85
+    },
+    {
+      "task_id": "robotic_arm_missing_component_42_0__q4",
+      "question": "Are there more objects in the upper half of the image than in the lower half?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 12.395
+    },
+    {
+      "task_id": "robotic_arm_missing_component_42_0__q5",
+      "question": "Are the objects spread across more than half of the image width?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 9.918
+    },
+    {
+      "task_id": "robotic_arm_missing_component_42_0__q6",
+      "question": "Is any expected component missing from the objects in this scene?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 12.993
+    },
+    {
+      "task_id": "robotic_arm_missing_component_42_0__q7",
+      "question": "Is there a visible surface defect on any object in this scene?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 12.893
+    },
+    {
+      "task_id": "robotic_arm_missing_component_42_0__q8",
+      "question": "Is any object in this scene partially hidden by another surface or object?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 12.046
+    },
+    {
+      "task_id": "robotic_arm_incorrect_placement_42_0__q1",
+      "question": "How many industrial robotic arm objects are visible in this scene?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 10.181
+    },
+    {
+      "task_id": "robotic_arm_incorrect_placement_42_0__q2",
+      "question": "Which object category appears closest to the left edge of the image?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 9.785
+    },
+    {
+      "task_id": "robotic_arm_incorrect_placement_42_0__q3",
+      "question": "Does every robotic arm in this scene have a visible end effector?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 11.619
+    },
+    {
+      "task_id": "robotic_arm_incorrect_placement_42_0__q4",
+      "question": "Are there more objects in the upper half of the image than in the lower half?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 11.102
+    },
+    {
+      "task_id": "robotic_arm_incorrect_placement_42_0__q5",
+      "question": "Are the objects spread across more than half of the image width?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 10.827
+    },
+    {
+      "task_id": "robotic_arm_incorrect_placement_42_0__q6",
+      "question": "Is any expected component missing from the objects in this scene?",
+      "response": "",
+      "status": "error",
+      "error": "RuntimeError: OpenRouter error 429: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+      "empty_response": false,
+      "elapsed_s": 13.907
+    }
+  ],
+  "scores": {
+    "total": 0,
+    "correct": 0,
+    "incorrect": 0,
+    "accuracy": 0.0,
+    "avg_latency_s": 11.36,
+    "per_category": {},
+    "per_challenge": {},
+    "details": [],
+    "failed_requests": 14,
+    "empty_responses": 0
+  }
+}

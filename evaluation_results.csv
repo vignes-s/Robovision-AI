@@ -1,0 +1,9 @@
+task_id,question,expected,prediction,correct
+robotic_arm_missing_component_42_0__q1,How many industrial robotic arm objects are visible in this scene?,8,7,False
+robotic_arm_missing_component_42_0__q2,Which object category appears closest to the left edge of the image?,robotic arm,robotic arm,True
+robotic_arm_missing_component_42_0__q3,Does every robotic arm in this scene have a visible end effector?,no,"Yes, every robotic arm in the scene has a visible end effector at its tip.",False
+robotic_arm_missing_component_42_0__q4,Are there more objects in the upper half of the image than in the lower half?,yes,"Yes, there are 4 objects in the upper half and 3 objects in the lower half.",True
+robotic_arm_missing_component_42_0__q5,Are the objects spread across more than half of the image width?,yes,Yes,True
+robotic_arm_missing_component_42_0__q6,Is any expected component missing from the objects in this scene?,yes,"No, all the objects in the scene appear to be complete with their respective components (bases, arm segments, joints, and end effectors). None seem to be missing a part that is present in the others.",False
+robotic_arm_missing_component_42_0__q7,Is there a visible surface defect on any object in this scene?,no,"No, there are no visible surface defects on any object in this scene. The blue robotic arm figures appear smooth and uniform without scratches, dents, or cracks.",True
+robotic_arm_missing_component_42_0__q8,Is any object in this scene partially hidden by another surface or object?,no,No,True
