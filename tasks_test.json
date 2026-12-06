@@ -1,0 +1,321 @@
+[
+  {
+    "task_id": "robotic_arm_missing_component_21_0__q1",
+    "scene_id": "robotic_arm_missing_component_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_missing_component_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "missing_component",
+    "question": "How many industrial robotic arm objects are visible in this scene?",
+    "answer": "6",
+    "question_category": "object_counting",
+    "evidence": {
+      "object_count": 6
+    },
+    "validation": {
+      "method": "mask_instance_count",
+      "status": "pass",
+      "independent_answer": "6",
+      "reason": "mask instances=6, metadata=6"
+    }
+  },
+  {
+    "task_id": "robotic_arm_missing_component_21_0__q2",
+    "scene_id": "robotic_arm_missing_component_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_missing_component_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "missing_component",
+    "question": "Which object category appears closest to the left edge of the image?",
+    "answer": "robotic arm",
+    "question_category": "object_identification",
+    "evidence": {
+      "leftmost_object": "obj_0",
+      "category": "robotic_arm"
+    },
+    "validation": {
+      "method": "leftmost_category",
+      "status": "pass",
+      "independent_answer": "robotic arm",
+      "reason": "leftmost object=obj_0"
+    }
+  },
+  {
+    "task_id": "robotic_arm_missing_component_21_0__q3",
+    "scene_id": "robotic_arm_missing_component_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_missing_component_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "missing_component",
+    "question": "Does every robotic arm in this scene have a visible end effector?",
+    "answer": "no",
+    "question_category": "component_identification",
+    "evidence": {
+      "component": "end_effector",
+      "objects_missing_component": [
+        "obj_0"
+      ]
+    },
+    "validation": {
+      "method": "object_graph_component_check",
+      "status": "pass",
+      "independent_answer": "no",
+      "reason": "objects missing 'end_effector': 1"
+    }
+  },
+  {
+    "task_id": "robotic_arm_missing_component_21_0__q4",
+    "scene_id": "robotic_arm_missing_component_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_missing_component_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "missing_component",
+    "question": "Are there more objects in the upper half of the image than in the lower half?",
+    "answer": "no",
+    "question_category": "spatial_reasoning",
+    "evidence": {
+      "upper_half": 2,
+      "lower_half": 4,
+      "midline_y": 384
+    },
+    "validation": {
+      "method": "coordinate_half_count",
+      "status": "pass",
+      "independent_answer": "no",
+      "reason": "upper=2, lower=4"
+    }
+  },
+  {
+    "task_id": "robotic_arm_missing_component_21_0__q5",
+    "scene_id": "robotic_arm_missing_component_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_missing_component_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "missing_component",
+    "question": "Are the objects spread across more than half of the image width?",
+    "answer": "yes",
+    "question_category": "relative_positioning",
+    "evidence": {
+      "horizontal_spread_px": 624,
+      "threshold_px": 384
+    },
+    "validation": {
+      "method": "coordinate_spread_check",
+      "status": "pass",
+      "independent_answer": "yes",
+      "reason": "spread=624px threshold=384px"
+    }
+  },
+  {
+    "task_id": "robotic_arm_missing_component_21_0__q6",
+    "scene_id": "robotic_arm_missing_component_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_missing_component_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "missing_component",
+    "question": "Is any expected component missing from the objects in this scene?",
+    "answer": "yes",
+    "question_category": "missing_component_detection",
+    "evidence": {
+      "challenge": "missing_component"
+    },
+    "validation": {
+      "method": "challenge_rule",
+      "status": "pass",
+      "independent_answer": "yes",
+      "reason": "challenge='missing_component'"
+    }
+  },
+  {
+    "task_id": "robotic_arm_missing_component_21_0__q7",
+    "scene_id": "robotic_arm_missing_component_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_missing_component_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "missing_component",
+    "question": "Is there a visible surface defect on any object in this scene?",
+    "answer": "no",
+    "question_category": "visual_defect_identification",
+    "evidence": {
+      "defective_objects": []
+    },
+    "validation": {
+      "method": "defect_registry",
+      "status": "pass",
+      "independent_answer": "no",
+      "reason": "defective objects: 0"
+    }
+  },
+  {
+    "task_id": "robotic_arm_missing_component_21_0__q8",
+    "scene_id": "robotic_arm_missing_component_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_missing_component_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "missing_component",
+    "question": "Is any object in this scene partially hidden by another surface or object?",
+    "answer": "no",
+    "question_category": "occlusion_detection",
+    "evidence": {
+      "occluded_objects": []
+    },
+    "validation": {
+      "method": "occlusion_registry",
+      "status": "pass",
+      "independent_answer": "no",
+      "reason": "occluded objects: 0"
+    }
+  },
+  {
+    "task_id": "robotic_arm_simulated_surface_defect_21_0__q1",
+    "scene_id": "robotic_arm_simulated_surface_defect_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_simulated_surface_defect_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "simulated_surface_defect",
+    "question": "How many industrial robotic arm objects are visible in this scene?",
+    "answer": "7",
+    "question_category": "object_counting",
+    "evidence": {
+      "object_count": 7
+    },
+    "validation": {
+      "method": "mask_instance_count",
+      "status": "pass",
+      "independent_answer": "7",
+      "reason": "mask instances=7, metadata=7"
+    }
+  },
+  {
+    "task_id": "robotic_arm_simulated_surface_defect_21_0__q2",
+    "scene_id": "robotic_arm_simulated_surface_defect_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_simulated_surface_defect_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "simulated_surface_defect",
+    "question": "Which object category appears closest to the left edge of the image?",
+    "answer": "robotic arm",
+    "question_category": "object_identification",
+    "evidence": {
+      "leftmost_object": "obj_6",
+      "category": "robotic_arm"
+    },
+    "validation": {
+      "method": "leftmost_category",
+      "status": "pass",
+      "independent_answer": "robotic arm",
+      "reason": "leftmost object=obj_6"
+    }
+  },
+  {
+    "task_id": "robotic_arm_simulated_surface_defect_21_0__q3",
+    "scene_id": "robotic_arm_simulated_surface_defect_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_simulated_surface_defect_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "simulated_surface_defect",
+    "question": "Does every robotic arm in this scene have a visible end effector?",
+    "answer": "yes",
+    "question_category": "component_identification",
+    "evidence": {
+      "component": "end_effector",
+      "objects_missing_component": []
+    },
+    "validation": {
+      "method": "object_graph_component_check",
+      "status": "pass",
+      "independent_answer": "yes",
+      "reason": "objects missing 'end_effector': 0"
+    }
+  },
+  {
+    "task_id": "robotic_arm_simulated_surface_defect_21_0__q4",
+    "scene_id": "robotic_arm_simulated_surface_defect_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_simulated_surface_defect_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "simulated_surface_defect",
+    "question": "Are there more objects in the upper half of the image than in the lower half?",
+    "answer": "yes",
+    "question_category": "spatial_reasoning",
+    "evidence": {
+      "upper_half": 4,
+      "lower_half": 3,
+      "midline_y": 384
+    },
+    "validation": {
+      "method": "coordinate_half_count",
+      "status": "pass",
+      "independent_answer": "yes",
+      "reason": "upper=4, lower=3"
+    }
+  },
+  {
+    "task_id": "robotic_arm_simulated_surface_defect_21_0__q5",
+    "scene_id": "robotic_arm_simulated_surface_defect_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_simulated_surface_defect_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "simulated_surface_defect",
+    "question": "Are the objects spread across more than half of the image width?",
+    "answer": "yes",
+    "question_category": "relative_positioning",
+    "evidence": {
+      "horizontal_spread_px": 412,
+      "threshold_px": 384
+    },
+    "validation": {
+      "method": "coordinate_spread_check",
+      "status": "pass",
+      "independent_answer": "yes",
+      "reason": "spread=412px threshold=384px"
+    }
+  },
+  {
+    "task_id": "robotic_arm_simulated_surface_defect_21_0__q6",
+    "scene_id": "robotic_arm_simulated_surface_defect_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_simulated_surface_defect_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "simulated_surface_defect",
+    "question": "Is any expected component missing from the objects in this scene?",
+    "answer": "no",
+    "question_category": "missing_component_detection",
+    "evidence": {
+      "challenge": "simulated_surface_defect"
+    },
+    "validation": {
+      "method": "challenge_rule",
+      "status": "pass",
+      "independent_answer": "no",
+      "reason": "challenge='simulated_surface_defect'"
+    }
+  },
+  {
+    "task_id": "robotic_arm_simulated_surface_defect_21_0__q7",
+    "scene_id": "robotic_arm_simulated_surface_defect_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_simulated_surface_defect_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "simulated_surface_defect",
+    "question": "Is there a visible surface defect on any object in this scene?",
+    "answer": "yes",
+    "question_category": "visual_defect_identification",
+    "evidence": {
+      "defective_objects": [
+        "obj_0",
+        "obj_1"
+      ]
+    },
+    "validation": {
+      "method": "defect_registry",
+      "status": "pass",
+      "independent_answer": "yes",
+      "reason": "defective objects: 2"
+    }
+  },
+  {
+    "task_id": "robotic_arm_simulated_surface_defect_21_0__q8",
+    "scene_id": "robotic_arm_simulated_surface_defect_21_0",
+    "image_path": "C:\\Users\\acer\\OneDrive\\Desktop\\Innodata\\robovision-ai\\data\\generated_images\\robotic_arm_simulated_surface_defect_21_0.png",
+    "category": "robotic_arm",
+    "challenge": "simulated_surface_defect",
+    "question": "Is any object in this scene partially hidden by another surface or object?",
+    "answer": "no",
+    "question_category": "occlusion_detection",
+    "evidence": {
+      "occluded_objects": []
+    },
+    "validation": {
+      "method": "occlusion_registry",
+      "status": "pass",
+      "independent_answer": "no",
+      "reason": "occluded objects: 0"
+    }
+  }
+]
