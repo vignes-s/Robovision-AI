@@ -1,0 +1,9 @@
+streamlit>=1.36
+plotly>=5.22
+pillow>=10.3
+numpy>=1.26
+opencv-python-headless>=4.9
+requests>=2.31
+python-dotenv>=1.0
+pandas>=2.2
+pytest>=8.0
